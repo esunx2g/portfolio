@@ -1,45 +1,42 @@
 <section id="about" class="mb-32">
     <div class="flex flex-col md:flex-row gap-12 items-start">
-        <div class="w-full md:w-64 flex-shrink-0">
+        <div class="profile-column flex-shrink-0">
             <div class="profile-frame w-full aspect-[3/4] overflow-hidden rounded shadow-sm">
                 <img src="images/profile.jpg" alt="Eunsung Lee" class="w-full h-full object-cover" onerror="this.style.display='none'; this.parentElement.innerHTML='<i class=\'fas fa-user text-gray-300 text-6xl\'></i>';">
             </div>
-            <div class="mt-4 text-left">
-                <p class="text-[10px] font-bold uppercase tracking-widest text-gray-400 mb-1">Academic History</p>
-                <div class="flex items-start gap-1.5 text-xs font-semibold leading-snug">
-                    <span class="shrink-0">•</span>
-                    <span>B.S. in Computer Engineering, KNUT</span>
-                </div>
+            <div class="academic-history">
+                <h3>Academic History</h3>
+                <p>B.S. in Computer Engineering, KNUT</p>
+                <p>Intern &middot; SNU Graduate School of AI</p>
             </div>
         </div>
 
         <div class="flex-1">
-            <h1 class="hero-title heading-font text-4xl font-extrabold tracking-tight text-[color:var(--academic-dark)] md:text-5xl lg:text-6xl mb-4 leading-[1.1]">
-                Eunsung Lee
-            </h1>
-            <p class="mono text-xs uppercase tracking-[0.25em] text-gray-400 mb-6">
-                Causal Representation Learning for Generative Modeling
-            </p>
-            <div class="h-1 w-16 bg-black mb-8"></div>
-            <div class="text-lg text-[color:var(--muted-ink)] leading-relaxed font-normal mb-8">
-                <p class="mb-6">Hello, I am <strong>Eunsung Lee</strong>.</p>
+            <h2 class="about-heading">About</h2>
+
+            <div class="about-copy text-[color:var(--muted-ink)] mb-8">
                 <p class="mb-6">
-                    My research focuses on understanding latent structures in high-dimensional data
-                    and leveraging them for controllable and robust generative modeling.
-                    I am particularly interested in probabilistic modeling as a framework for
-                    representing uncertainty and complex data distributions.
+                    My primary research interest is <strong>robust representation learning</strong>:
+                    learning representations that remain reliable under noise, perturbations,
+                    and distribution shifts.
                 </p>
                 <p>
-                    My approach combines theoretical analysis with empirical validation to uncover
-                    fundamental principles behind modern machine learning systems.
+                    My broader interests span robust machine learning, generative models,
+                    and computer vision. I am also interested in embodied AI and
+                    vision-language-action models, particularly how learned representations
+                    can connect visual understanding with action.
                 </p>
             </div>
-            <div class="flex flex-wrap gap-2">
-                <span class="keyword-tag">Computer Vision</span>
-                <span class="keyword-tag">Generative Models</span>
-                <span class="keyword-tag">Causal Representation Learning</span>
-                <span class="keyword-tag">3D Vision</span>
-                <span class="keyword-tag">Probabilistic Modeling</span>
+            <div class="research-interests">
+                <h3 class="research-interests__label">Research Interests</h3>
+                <ul class="flex flex-wrap gap-2" aria-label="Research interests">
+                    <li class="keyword-tag">Representation Learning</li>
+                    <li class="keyword-tag">Robust Machine Learning</li>
+                    <li class="keyword-tag">Generative Models</li>
+                    <li class="keyword-tag">Embodied AI</li>
+                    <li class="keyword-tag">Vision-Language-Action</li>
+                    <li class="keyword-tag">Computer Vision</li>
+                </ul>
             </div>
         </div>
     </div>
