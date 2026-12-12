@@ -243,24 +243,15 @@ nav a:hover::after, nav a:focus-visible::after { width: 100%; }
 .hero-links a:hover { border-color: #93b9f3; background: white; }
 .hero-links a > span { margin-left: 0.125rem; color: #7b91af; font-size: 0.75rem; }
 .home-banner__copy { min-width: 0; }
-.representation-art { width: calc(100% + 5rem); max-width: 600px; justify-self: start; pointer-events: none; }
+.representation-art { width: calc(100% + 2.5rem); max-width: 480px; justify-self: center; pointer-events: none; }
 .representation-art svg { display: block; width: 100%; height: auto; }
-.representation-label { font-family: 'Roboto Mono', monospace; font-size: 12px; letter-spacing: 1.1px; font-weight: 500; }
-.representation-flow { animation: representation-flow 7s linear infinite; }
-.flow-secondary { animation-delay: -2.5s; animation-duration: 9s; }
-.flow-tertiary { animation-delay: -4s; animation-duration: 11s; }
-.encoder-signal { animation-duration: 4s; }
-.encoder-node { animation: encoder-activation 4s ease-in-out infinite; }
-.encoder-equation { font-size: 14px; font-style: italic; }
-.architecture-label { font-size: 15px; font-weight: 600; letter-spacing: 0.7px; }
-.modality-label { font-family: 'Pretendard', sans-serif; font-size: 16px; font-weight: 500; }
-@keyframes encoder-activation {
-    0%, 70%, 100% { fill: #eff6ff; }
-    35% { fill: #60a5fa; }
+.representation-cloud { animation: representation-drift 10s ease-in-out infinite; }
+.representation-vector-static { display: none; }
+.space-symbol { font-family: 'Roboto Mono', monospace; font-size: 12px; font-style: italic; }
+@keyframes representation-drift {
+    0%, 100% { transform: translate(0, 0); }
+    50% { transform: translate(var(--drift-x), var(--drift-y)); }
 }
-.representation-pulse { animation: representation-pulse 5s ease-in-out infinite; }
-@keyframes representation-flow { to { stroke-dashoffset: -112; } }
-@keyframes representation-pulse { 0%, 100% { opacity: 0.3; } 50% { opacity: 0.85; } }
 .section-title, .about-heading { display: flex; align-items: center; gap: 0.875rem; }
 .section-number {
     display: inline-flex;
@@ -315,5 +306,6 @@ nav a:hover::after, nav a:focus-visible::after { width: 100%; }
 }
 @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after { transition: none !important; animation: none !important; }
-    .network-particle { display: none; }
+    .representation-vector { display: none; }
+    .representation-vector-static { display: inline; }
 }
